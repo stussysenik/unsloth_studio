@@ -1,0 +1,14 @@
+# This directory is a Python virtual environment that was accidentally committed.
+# The venv is regenerable and must not be tracked.
+bin/
+lib/
+lib64/
+include/
+share/
+pyvenv.cfg
+.lock
+CACHEDIR.TAG
+__pycache__/
+*.py[cod]
+.env
+.env.local
